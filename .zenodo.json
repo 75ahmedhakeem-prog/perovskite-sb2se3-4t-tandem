@@ -1,0 +1,46 @@
+{
+  "title": "Perovskite/Sb2Se3 four-terminal tandem: calibrated SCAPS-1D and machine-learning design (code and data)",
+  "upload_type": "software",
+  "description": "<p>Code and data behind the article \"Bandgap is not enough: hole-transport alignment sets the optimum bandgap in device-calibrated perovskite/Sb2Se3 tandem solar cells\".</p><p>The package contains the SCAPS-1D 3.3.12 definition files of the calibrated perovskite top cell and Sb2Se3 bottom cell, the AM1.5G and filtered spectra, the SCAPS-1D result files of the calibration, blind test, extended design and perovskite bandgap scan, the 9600- and 13 440-sample tandem datasets, the XGBoost and neural-network models with level hold-out tests and baselines, transfer-matrix optics, Monte Carlo uncertainty propagation and the detailed-balance limit, and the Python scripts and figure scripts. See README.md for instructions.</p>",
+  "creators": [
+    {
+      "name": "Ahmed, Saleh A.",
+      "affiliation": "Department of Chemistry, Faculty of Science, Umm Al-Qura University, Makkah, Saudi Arabia"
+    },
+    {
+      "name": "Altass, Hatem M.",
+      "affiliation": "Department of Chemistry, Faculty of Science, Umm Al-Qura University, Makkah, Saudi Arabia"
+    },
+    {
+      "name": "Jassas, Rabab S.",
+      "affiliation": "Department of Chemistry, Jamoum University College, Umm Al-Qura University, Makkah, Saudi Arabia"
+    },
+    {
+      "name": "Natto, Sameer S. A.",
+      "affiliation": "Department of Physics, Faculty of Science, Umm Al-Qura University, Makkah, Saudi Arabia"
+    },
+    {
+      "name": "Timoumi, A.",
+      "affiliation": "Department of Physics, Faculty of Science, Umm Al-Qura University, Makkah, Saudi Arabia"
+    },
+    {
+      "name": "Abdel Hakeem, A. M.",
+      "affiliation": "Physics Department, Faculty of Science, Sohag University, Sohag, Egypt",
+      "orcid": "0000-0001-6784-0889"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "four-terminal tandem",
+    "wide-bandgap perovskite",
+    "antimony selenide",
+    "Sb2Se3",
+    "SCAPS-1D",
+    "hole-transport alignment",
+    "machine learning",
+    "solar cells"
+  ],
+  "version": "1.0.0",
+  "language": "eng"
+}
