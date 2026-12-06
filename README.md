@@ -1,6 +1,6 @@
 # Perovskite/Sb2Se3 four-terminal tandem: calibrated SCAPS-1D and machine-learning design
 
-Code and data for the manuscript *"Bandgap is not enough: hole-transport alignment sets the optimum bandgap in device-calibrated perovskite/Sb2Se3 tandem solar cells"* (S. A. Ahmed, H. M. Altass, R. S. Jassas, S. S. A. Natto, A. Timoumi, A. M. Abdel Hakeem).
+Code and data for the manuscript *"Bandgap is not enough: hole-transport alignment and machine-learning design of device-calibrated perovskite/Sb2Se3 tandem solar cells"* (S. A. Ahmed, H. M. Altass, R. S. Jassas, S. S. A. Natto, A. Timoumi, A. M. Abdel Hakeem).
 
 ## Contents
 

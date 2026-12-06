@@ -1,7 +1,7 @@
 {
   "title": "Perovskite/Sb2Se3 four-terminal tandem: calibrated SCAPS-1D and machine-learning design (code and data)",
   "upload_type": "software",
-  "description": "<p>Code and data behind the article \"Bandgap is not enough: hole-transport alignment sets the optimum bandgap in device-calibrated perovskite/Sb2Se3 tandem solar cells\".</p><p>The package contains the SCAPS-1D 3.3.12 definition files of the calibrated perovskite top cell and Sb2Se3 bottom cell, the AM1.5G and filtered spectra, the SCAPS-1D result files of the calibration, blind test, extended design and perovskite bandgap scan, the 9600- and 13 440-sample tandem datasets, the XGBoost and neural-network models with level hold-out tests and baselines, transfer-matrix optics, Monte Carlo uncertainty propagation and the detailed-balance limit, and the Python scripts and figure scripts. See README.md for instructions.</p>",
+  "description": "<p>Code and data behind the article \"Bandgap is not enough: hole-transport alignment and machine-learning design of device-calibrated perovskite/Sb2Se3 tandem solar cells\".</p><p>The package contains the SCAPS-1D 3.3.12 definition files of the calibrated perovskite top cell and Sb2Se3 bottom cell, the AM1.5G and filtered spectra, the SCAPS-1D result files of the calibration, blind test, extended design and perovskite bandgap scan, the 9600- and 13 440-sample tandem datasets, the XGBoost and neural-network models with level hold-out tests and baselines, transfer-matrix optics, Monte Carlo uncertainty propagation and the detailed-balance limit, and the Python scripts and figure scripts. See README.md for instructions.</p>",
   "creators": [
     {
       "name": "Ahmed, Saleh A.",
